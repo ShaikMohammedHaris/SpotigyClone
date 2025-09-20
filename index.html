@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utitity.css" />
+  </head>
+  <body>
+    <div class="container bg-black flex">
+      <div class="left radius">
+        <div class="closeIcon">
+          <img class="close" src="close.svg" alt="This is a close button">
+        </div>
+        <div class="home bg-grey m-1 p-1 radius">
+          <div class="logo">
+            <img class="invert" src="logo.svg" alt="logo" />
+          </div>
+          <ul>
+             <li><img class="invert" src="home.svg" alt="home" />Home</li>
+            <li><img class="invert" src="search.svg" alt="search" />Search</li>
+          </ul>
+        </div>
+        <div class="library bg-grey m-1 radius">
+          <div class="heading p-1">
+            <img class="invert" src="playlist.svg" alt="playlist" />
+            <h4>Your Library</h4>
+          </div>
+          <div class="songList">
+            <ul>
+               
+            </ul>
+          </div>
+          <div class="footer">
+            <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+            <a href="https://www.spotify.com/in-en/safetyandprivacy/"
+              >Safety & Privacy Center</a
+            >
+            <a href="https://www.spotify.com/in-en/legal/privacy-policy/"
+              >Privacy Policy</a
+            >
+            <a href="https://www.spotify.com/in-en/legal/cookies-policy/"
+              >Cookies</a
+            >
+            <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"
+              >About Ads</a
+            >
+            <a href="https://www.spotify.com/in-en/accessibility/"
+              >Accessibility</a
+            >
+            <a
+              href="https://www.spotify.com/legal/cookies-policy/"
+              target="_blank"
+              >Cookies</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="right bg-grey radius m-1">
+        <div class="header">
+          <div class="navbar">
+            <img class="hamburger" src="hamburger.svg" alt="">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24 "
+              width="24"
+              height="24"
+              color="#ffffff"
+              fill="none"
+            >
+              <path
+                d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="#fffff"
+              fill="none"
+            >
+              <path
+                d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="buttons">
+            <button class="signup">Signup</button>
+            <button class="login">Log in</button>
+          </div>
+        </div>
+        <div class="spotifyContainer">
+          <h2>Spotify Playlists</h2>
+          <diV class="cardContainer">  
+
+          </diV> 
+          <div class="playbar">
+              <div class="seekbar">
+                <div class="circle"></div>
+              </div>
+          <div class="above">
+            <div class="songinfo">
+
+            </div>
+            <div class="control">
+              <img id="prev" src="LeftPrev.svg" alt="This is a prev button">
+              <img id="play" src="playButton.svg" alt="This is a play Button">
+              <img id="next" src="rightNext.svg" alt="This is a next button">
+            </div>
+            <div class="times">
+
+              <div class="songtime"></div>
+              <div class="volume">
+                <img width="22px" class="invert" src="volume.svg" alt="This is a volume button">
+                <div class="range">
+                  <input style=" width:80px ;height: 10px; border: 2px solid red;" type="range" name="Range" id="Range">
+                </div>
+              </div>
+              </div>
+            
+          </div>
+          
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
